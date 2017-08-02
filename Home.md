@@ -1,1 +1,1 @@
-Welcome to the SWT17-Project-02 wiki!
+Want to learn how to etoys calliope? You came to the right place.
