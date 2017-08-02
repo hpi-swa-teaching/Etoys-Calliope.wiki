@@ -17,6 +17,7 @@ A visual representation of an Etoys entitiy, for instance a Calliope Morph. An E
 The Viewer contains all ‘actions’ an Etoys Morph is capable to do. For instance, a Calliope Morph can display text or change the color of its RGB LED. You can open the Viewer for a specific Etoys Morph by right-clicking and then clicking on  icon.
 
 #### Script Editor
+![Script Editor of Etoys](https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/scripteditor.png?raw=true)
 Drag out an action block from the viewer to create a new script. You can add other steps to the script by dragging more actions into the Script Editor. Run the script by clicking on the ‘!’-icon. You can choose the ‘trigger’ of the script by clicking on the ‘normal’-button and selecting your desired action. Here you can also chose to run your script on a custom event which can be accessed by clicking on  .
 Your scripts are always available in the Viewer and can also be used in other scripts.
 Ignore this  button!!!111!! (Please)
