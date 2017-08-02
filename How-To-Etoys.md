@@ -82,10 +82,10 @@ This will make sure, you have your default tile set and ready in place.
 Depending on what your tile should do, you will have to implement different methods here. Refer to the already implemented tiles for inspiration and input.
 
 Methods you may find useful:  
-parseNodeWith:  
+    parseNodeWith:  
 This is called whenever the code block is recompiled, which happens whenever something in it is changed.
 
-Value  
+    value  
 This is the “transformation” method used whenever you have a tile that must be somehow modified to give you a string that is useful smalltalk-code. Refer to you LedPickerTile for an example.
 
 They work together like so: parseNodeWith needs to know how to modify the so-called literal - the piece of code that will be put into the program that is compiled from the codeblock. Value gives the method that does the actual transformation and should always return a string.
