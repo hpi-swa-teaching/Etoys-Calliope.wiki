@@ -19,6 +19,6 @@ The Viewer contains all ‘actions’ an Etoys Morph is capable to do. For insta
 #### Script Editor
 <img src="https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/scripteditor.png?raw=true" width="400">
     
-Drag out an action block from the viewer to create a new script. You can add other steps to the script by dragging more actions into the Script Editor. Run the script by clicking on the ‘!’-icon. You can choose the ‘trigger’ of the script by clicking on the ‘normal’-button and selecting your desired action. Here you can also chose to run your script on a custom event which can be accessed by clicking on  .
+Drag out an action block from the viewer to create a new script. You can add other steps to the script by dragging more actions into the Script Editor. Run the script by clicking on the ‘!’-icon. You can choose the ‘trigger’ of the script by clicking on the ‘normal’-button and selecting your desired action. Here you can also chose to run your script on a custom event which can be accessed by clicking on 'More...'.  
 Your scripts are always available in the Viewer and can also be used in other scripts.
-Ignore this  button!!!111!! (Please)
+Ignore this <img src="https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/doNotUse.PNG?raw=true" width="20"> button.
