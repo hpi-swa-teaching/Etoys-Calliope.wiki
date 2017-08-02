@@ -14,7 +14,7 @@ Open the Object Catalog by clicking on the  icon in the Navigation Bar. The Obje
 A visual representation of an Etoys entitiy, for instance a Calliope Morph. An Etoys Morph can be programmed by the user and behaves accordingly. It can interact with other Etoys Morphs and respond to user input. 
 
 #### Viewer
-The Viewer contains all ‘actions’ an Etoys Morph is capable to do. For instance, a Calliope Morph can display text or change the color of its RGB LED. You can open the Viewer for a specific Etoys Morph by right-clicking and then clicking on  icon.
+The Viewer contains all ‘actions’ an Etoys Morph is capable to do. For instance, a Calliope Morph can display text or change the color of its RGB LED. You can open the Viewer for a specific Etoys Morph by right-clicking and then clicking on <img src="https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/eye.png?raw=true" width="40"> icon.
 
 #### Script Editor
 <img src="https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/scripteditor.png?raw=true" width="400">
