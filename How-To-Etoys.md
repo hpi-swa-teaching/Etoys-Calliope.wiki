@@ -1,5 +1,5 @@
 # How To Etoys: Implementing new Functionalities
-## Player-morph
+## Player - Morph
 
 To implement a new Etoys Morph you need two basic classes: the player and the morph. The player implements functionality while the morph is responsible for appearance (‘costume’ of the player).
 ### Important methods for the morph:
