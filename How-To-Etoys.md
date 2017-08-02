@@ -54,17 +54,18 @@ In _cursive_ are indices that you choose to set, in **bold** are methods you nee
 
 A slot is used for states of the morph. In our case, the RGB Led has a slot which holds its color.
 
-A new slot is an array which looks like this: 
-    #(slot nameOfSlot ‘descriptionOfSlot’ type readWrite/readOnly #Player getterForVariable #Player setterForVariable:)  
+A new slot is an array which looks like this:  
+#(slot _nameOfSlot_ ‘descriptionOfSlot’ **type** _readWrite/readOnly_ #Player **getterForVariable** #Player **setterForVariable:**)   
 This will create a slot of the given type in your viewer. Via its getter it will show the current value of the variable. Whenever the user changes the value in the script, the setter will be called. Getters and setters need to be implemented on the instance side of your player.
 
 A command calls a method on a given variable.  
-A command is also an array and can look like this: 
-    #(command methodToBeCalled: ‘descriptionOfCommand’ type)
+A command is also an array and can look like this:   
+#(command **methodToBeCalled:** ‘descriptionOfCommand’ **type**)  
 This will create a code block which on execution will call the method you choose. The parameter for this method will be whatever the given type holds.  
 I.e. if the method is showNumber: and the type is Number (this is set to 5 by default), on execution of the code block will call showNumber: 5.
 
-A command can also execute methods without parameters, like so: #(command methodToBeCalled ‘descriptionOfCommand’)
+A command can also execute methods without parameters, like so:  
+#(command **methodToBeCalled** ‘descriptionOfCommand’)  
 A good example of this is “clearScreen”, which on execution only does one thing: clear the screen.
 
 ### Implementing your own types and tiles
@@ -82,10 +83,11 @@ This will make sure, you have your default tile set and ready in place.
 Depending on what your tile should do, you will have to implement different methods here. Refer to the already implemented tiles for inspiration and input.
 
 Methods you may find useful:  
-    parseNodeWith:  
+
+`parseNodeWith: `  
 This is called whenever the code block is recompiled, which happens whenever something in it is changed.
 
-    value  
+`value `  
 This is the “transformation” method used whenever you have a tile that must be somehow modified to give you a string that is useful smalltalk-code. Refer to you LedPickerTile for an example.
 
 They work together like so: parseNodeWith needs to know how to modify the so-called literal - the piece of code that will be put into the program that is compiled from the codeblock. Value gives the method that does the actual transformation and should always return a string.
