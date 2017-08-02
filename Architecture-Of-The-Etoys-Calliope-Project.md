@@ -11,7 +11,7 @@ Controls the CalliopeMorph and executes the actions given by the Etoys environme
 
 The Player, Viewer, ScriptEditor and TileMorph classes are implemented by the Etoys and Squeak environment.
 
-### Other Classes
+# Other Classes
 CalliopeLEDMatrix
 Morph representing the LED Grid of the Calliope. Contains the logic for scrolling and flashing the corresponding morphs.
 
