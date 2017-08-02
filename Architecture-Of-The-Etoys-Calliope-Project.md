@@ -1,5 +1,3 @@
-# Architecture Of The Etoys Calliope-Project  
-  
 
 ![class diagram](https://raw.githubusercontent.com/HPI-SWA-Teaching/SWT17-Project-02/master/WikiImages/architecture.png)  
 
