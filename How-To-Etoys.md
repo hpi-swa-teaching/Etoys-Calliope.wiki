@@ -1,5 +1,31 @@
 # How To Etoys: Implementing new Functionalities
-    ## Viewer
+## Player-morph
+
+To implement a new Etoys Morph you need two basic classes: the player and the morph. The player implements functionality while the morph is responsible for appearance (‘costume’ of the player).
+### Important methods for the morph:
+#### On the class side:
+
+    descriptionForPartsBin
+	"Answer a description for use in a parts bin."
+	^ self partName:	'Calliope Mini' translatedNoop
+		categories:		{'Calliope' translatedNoop}
+		documentation:	'A Mini Computer' translatedNoop
+		sampleImageForm: (Form fromFileNamed: 'mini_board.png').  
+Implement this method to give the Object Catalog some information about your Etoys Morph. The second line also inititalizes the new category. The last line is optional.
+
+#### On the instance side:  
+    initializeToStandAlone
+this method is called when you drag the morph out of the object-browser. You can use it to initialize your morph.  
+  
+    self assuredPlayer
+You should call this when your morph is dragged out to make sure it has a Player attached.  
+  
+
+    newPlayerInstance
+	"This method should return an instance of your player"
+	^YourPlayerClass newUserInstance.    
+
+## Viewer
 ### allAdditionsToViewerCategories
 This method determines which categories will be shown in the viewer.
 
