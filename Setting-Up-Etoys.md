@@ -1,8 +1,8 @@
-* Start by setting up a fresh Squeak image
-* Save it and close all windows
-* Then simply execute this code in a workspace  
+- Start by setting up a fresh Squeak image
+- Save it and close all windows
+- Then simply execute this code in a workspace  
 
-kjk
+~~~
     ReleaseBuilderSqueakland
      intermediatePrepareForUsers.  
     Preferences
@@ -11,4 +11,4 @@ kjk
      enable: #showAdvancedNavigatorButtons;  
      disable: #eToyFriendly.  
     TheWorldMainDockingBar showWorldMainDockingBar: true.
-
+~~~
