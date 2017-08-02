@@ -8,13 +8,13 @@ Used for creating, loading and saving projects. Projects are essentially desktop
 If you need a clean desktop, just create a new project.
 
 #### Object Catalog
-Open the Object Catalog by clicking on the  icon in the Navigation Bar. The Object Catalog contains a collection of all available Etoys Objects. Choose a category and click on an object to open it in your workspace.
+Open the Object Catalog by clicking on the <img src="https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/catalog.png?raw=true" width="20"> icon in the Navigation Bar. The Object Catalog contains a collection of all available Etoys Objects. Choose a category and click on an object to open it in your workspace.
 
 #### Etoys Morph
 A visual representation of an Etoys entitiy, for instance a Calliope Morph. An Etoys Morph can be programmed by the user and behaves accordingly. It can interact with other Etoys Morphs and respond to user input. 
 
 #### Viewer
-The Viewer contains all ‘actions’ an Etoys Morph is capable to do. For instance, a Calliope Morph can display text or change the color of its RGB LED. You can open the Viewer for a specific Etoys Morph by right-clicking and then clicking on <img src="https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/eye.png?raw=true" width="40"> icon.
+The Viewer contains all ‘actions’ an Etoys Morph is capable to do. For instance, a Calliope Morph can display text or change the color of its RGB LED. You can open the Viewer for a specific Etoys Morph by right-clicking and then clicking on <img src="https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/eye.png?raw=true" width="20"> icon.
 
 #### Script Editor
 <img src="https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/scripteditor.png?raw=true" width="400">
