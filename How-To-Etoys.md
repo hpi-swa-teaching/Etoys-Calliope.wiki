@@ -25,6 +25,8 @@ You should call this when your morph is dragged out to make sure it has a Player
 	"This method should return an instance of your player"
 	^YourPlayerClass newUserInstance.    
 
+***
+
 ## Viewer
 ### allAdditionsToViewerCategories
 This method determines which categories will be shown in the viewer.
@@ -48,15 +50,17 @@ First, you declare the name of the category. Usually it will be the same as the 
 
 Next, you may add slots or commands to your category.
 
-In cursive are indices that you choose to set, in bold are methods you need to implement.
+In _cursive_ are indices that you choose to set, in **bold** are methods you need to implement.
 
 A slot is used for states of the morph. In our case, the RGB Led has a slot which holds its color.
 
-A new slot is an array which looks like this: #(slot nameOfSlot ‘descriptionOfSlot’ type readWrite/readOnly #Player getterForVariable #Player setterForVariable:)  
+A new slot is an array which looks like this: 
+    #(slot nameOfSlot ‘descriptionOfSlot’ type readWrite/readOnly #Player getterForVariable #Player setterForVariable:)  
 This will create a slot of the given type in your viewer. Via its getter it will show the current value of the variable. Whenever the user changes the value in the script, the setter will be called. Getters and setters need to be implemented on the instance side of your player.
 
 A command calls a method on a given variable.  
-A command is also an array and can look like this: #(command methodToBeCalled: ‘descriptionOfCommand’ type)
+A command is also an array and can look like this: 
+    #(command methodToBeCalled: ‘descriptionOfCommand’ type)
 This will create a code block which on execution will call the method you choose. The parameter for this method will be whatever the given type holds.  
 I.e. if the method is showNumber: and the type is Number (this is set to 5 by default), on execution of the code block will call showNumber: 5.
 
@@ -70,7 +74,8 @@ If you identify the need to add your own type and tile, you will firstly have to
 
 #### CalliopeYourType  
 This class only needs two methods. On instance side, implement defaultArgumentTile with your designated tile. On class side, override initialize and add your type to the default vocabulary with: Vocabulary allStandardVocabularies at: #CalliopeYour put: self new.  
-Whatever you pick here will be the type you put in your command or slot!
+**Whatever you pick here will be the type you put in your command or slot!**
+
 This will make sure, you have your default tile set and ready in place.
 
 #### CalliopeYourTile  
