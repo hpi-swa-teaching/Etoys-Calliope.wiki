@@ -2,7 +2,7 @@
 * Save it and close all windows
 * Then simply execute this code in a workspace  
 
-
+kjk
     ReleaseBuilderSqueakland
      intermediatePrepareForUsers.  
     Preferences
