@@ -12,3 +12,5 @@
      disable: #eToyFriendly.  
     TheWorldMainDockingBar showWorldMainDockingBar: true.
 ~~~
+
+- After the setup has completed, your UI size will most probably be huge; press CMD + '-' to make it smaller
