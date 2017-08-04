@@ -91,6 +91,8 @@ This is the “transformation” method used whenever you have a tile that must 
 
 They work together like so: parseNodeWith needs to know how to modify the so-called literal - the piece of code that will be put into the program that is compiled from the codeblock. Value gives the method that does the actual transformation and should always return a string.
 
+***
+
 ## Events
 When you want a script to be run on a custom event you do the following.  
 Sometime during your initialization you should register the events in your scripting system as follows:  
