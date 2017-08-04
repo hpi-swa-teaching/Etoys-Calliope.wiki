@@ -1,4 +1,4 @@
-![Welcome](https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/Calliopes%20unscharf.png?raw=true)
+![Welcome](https://github.com/HPI-SWA-Teaching/SWT17-Project-02/blob/master/WikiImages/calliope.png?raw=true)
 
 **Welcome to the Etoys Calliope Wiki!** We have gathered some information about the development with Etoys and our Calliope Extension.
 
